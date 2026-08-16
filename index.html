@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>first Child</title>
+<style>
+
+.title::before {
+  content: "🔥 ";
+}
+.title::after {
+  content: " 🚀";
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 4px;
+  background: #ff00c2;
+  margin-top: 8px;
+}
+
+.section-title::before {
+  content: " 🚀";
+
+}
+
+
+
+  
+.items li:first-child {
+  color: #ff00c2;
+  font-weight: bold;
+}
+
+.items li:last-child {
+  color: #00ff88;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+  
+  </style>
+</head>
+  <body>
+    <h2 class="title">My Skills</h2>
+
+    <h2 class="section-title">My Skills</h2>
+
+    <h2 class="section-title">My Projects</h2>
+
+<ul class="items">
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+  <li>React</li>
+  </ul>
+    
+  </body>
+  </html>
